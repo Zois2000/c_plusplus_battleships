@@ -1,0 +1,43 @@
+# Visual Studio
+.vs/
+
+# Build folders
+Debug/
+Release/
+x64/
+x86/
+
+# Intermediate files
+*.obj
+*.pch
+*.pdb
+*.ilk
+*.idb
+*.ipdb
+*.iobj
+
+# Executables
+*.exe
+*.dll
+*.lib
+*.exp
+
+# Logs
+*.log
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# CMake (falls verwendet)
+out/
+build/
+CMakeFiles/
+CMakeCache.txt
+
+# Temporary files
+*.tmp
+*.bak
+*~
